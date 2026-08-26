@@ -1,0 +1,21 @@
+# ══ NITRCLAW-SECURITY — never commit secrets ════════════════════════
+.env
+*.env
+.env.local
+.env.*
+!.env.example
+
+# PII-bearing artifacts must never reach this public repo
+debug_html/
+memory/
+*.log
+*RECON*.json
+*recon*.json
+snapshots/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
